@@ -22,11 +22,11 @@
 > <b>Summa</b>rized <b>fr</b>om <b>t</b>he <b>offi</b>cial AWS <b>Certi</b>fied <b>Da</b>ta <b>Engi</b>neer – <b>Assoc</b>iate (DEA-C01) <b>ex</b>am <b>gui</b>de (v1.1). <b>Exa</b>ct <b>word</b>ing: https://docs.aws.amazon.com/aws-certification/latest/data-engineer-associate-01/data-engineer-associate-01-domain4.html
 
 ### Task 4.1: Apply authentication mechanisms
-- **4.1.1** <b>Upd</b>ate [<b>Virt</b>ual <b>Priv</b>ate <b>Clo</b>ud [VPC]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-<b>v</b>pc) <b>secu</b>rity <b>gro</b>ups.
-- **4.1.2** <b>Cre</b>ate/<b>upd</b>ate [<b>Iden</b>tity <b>a</b>nd <b>Acc</b>ess <b>Manag</b>ement [IAM]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>a</b>ws-<b>i</b>am) <b>gro</b>ups, <b>rol</b>es, <b>endpo</b>ints, <b>a</b>nd <b>serv</b>ices.
+- **4.1.1** <b>Upd</b>ate [Virtual Private Cloud [VPC]](00-data-basics-for-beginners.md#amazon-vpc) <b>secu</b>rity <b>gro</b>ups.
+- **4.1.2** <b>Cre</b>ate/<b>upd</b>ate [Identity and Access Management [IAM]](00-data-basics-for-beginners.md#aws-iam) <b>gro</b>ups, <b>rol</b>es, <b>endpo</b>ints, <b>a</b>nd <b>serv</b>ices.
 - **4.1.3** <b>Cre</b>ate <b>a</b>nd <b>rot</b>ate <b>creden</b>tials ([<b>Secr</b>ets <b>Mana</b>ger](00-data-basics-for-beginners.md#aws-secrets-manager)).
-- **4.1.4** <b>S</b>et <b>u</b>p IAM <b>rol</b>es <b>f</b>or <b>acc</b>ess ([<b>Lam</b>bda](00-data-basics-for-beginners.md#aws-lambda), [<b>Applic</b>ation <b>Progra</b>mming <b>Inter</b>face [API]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>a</b>pi) <b>Gate</b>way, <b>Ama</b>zon <b>W</b>eb <b>Serv</b>ices [AWS] <b>Comm</b>and <b>Li</b>ne <b>Inter</b>face [CLI], [CloudFormation](00-data-basics-for-beginners.md#aws-cloudformation-cdk-and-sam)).
-- **4.1.5** <b>App</b>ly IAM <b>poli</b>cies <b>t</b>o <b>rol</b>es, <b>endpo</b>ints, <b>serv</b>ices ([<b>Sim</b>ple <b>Stor</b>age <b>Serv</b>ice [S3]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-s3) <b>Acc</b>ess <b>Poi</b>nts, PrivateLink).
+- **4.1.4** <b>S</b>et <b>u</b>p IAM <b>rol</b>es <b>f</b>or <b>acc</b>ess ([<b>Lam</b>bda](00-data-basics-for-beginners.md#aws-lambda), [Application Programming Interface [API]](00-data-basics-for-beginners.md#api) <b>Gate</b>way, <b>Ama</b>zon <b>W</b>eb <b>Serv</b>ices [AWS] <b>Comm</b>and <b>Li</b>ne <b>Inter</b>face [CLI], [CloudFormation](00-data-basics-for-beginners.md#aws-cloudformation-cdk-and-sam)).
+- **4.1.5** <b>App</b>ly IAM <b>poli</b>cies <b>t</b>o <b>rol</b>es, <b>endpo</b>ints, <b>serv</b>ices ([Simple Storage Service [S3]](00-data-basics-for-beginners.md#amazon-s3) <b>Acc</b>ess <b>Poi</b>nts, PrivateLink).
 - **4.1.6** <b>Desc</b>ribe <b>mana</b>ged <b>v</b>s <b>unman</b>aged <b>serv</b>ices.
 - **4.1.7** 🆕 <b>U</b>se <b>doma</b>ins, <b>dom</b>ain <b>uni</b>ts, <b>a</b>nd <b>proj</b>ects <b>i</b>n SageMaker <b>Unif</b>ied <b>Stu</b>dio.
 
@@ -34,13 +34,13 @@
 - **4.2.1** <b>Wri</b>te <b>cus</b>tom IAM <b>poli</b>cies <b>wh</b>en <b>mana</b>ged <b>poli</b>cies <b>d</b>on't <b>f</b>it.
 - **4.2.2** <b>Sto</b>re <b>applic</b>ation <b>a</b>nd <b>data</b>base <b>creden</b>tials (<b>Secr</b>ets <b>Mana</b>ger, <b>Param</b>eter <b>Sto</b>re).
 - **4.2.3** <b>Gra</b>nt <b>data</b>base <b>use</b>rs, <b>gro</b>ups, <b>a</b>nd <b>rol</b>es <b>acc</b>ess <b>i</b>n <b>a</b> <b>data</b>base ([<b>Reds</b>hift](00-data-basics-for-beginners.md#amazon-redshift)).
-- **4.2.4** <b>Man</b>age <b>permis</b>sions <b>wi</b>th [<b>La</b>ke <b>Forma</b>tion](00-data-basics-for-beginners.md#aws-lake-formation) (<b>f</b>or <b>Reds</b>hift, [<b>Elas</b>tic MapReduce [EMR]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-<b>e</b>mr), [<b>Ath</b>ena](00-data-basics-for-beginners.md#amazon-athena), S3).
+- **4.2.4** <b>Man</b>age <b>permis</b>sions <b>wi</b>th [<b>La</b>ke <b>Forma</b>tion](00-data-basics-for-beginners.md#aws-lake-formation) (<b>f</b>or <b>Reds</b>hift, [Elastic MapReduce [EMR]](00-data-basics-for-beginners.md#amazon-emr), [<b>Ath</b>ena](00-data-basics-for-beginners.md#amazon-athena), S3).
 - **4.2.5** <b>App</b>ly <b>ro</b>le-<b>bas</b>ed, <b>t</b>ag-<b>bas</b>ed, <b>a</b>nd <b>attri</b>bute-<b>bas</b>ed <b>authori</b>zation.
 - **4.2.6** <b>Bui</b>ld <b>cus</b>tom <b>lea</b>st-<b>privi</b>lege <b>poli</b>cies.
 
 ### Task 4.3: Ensure data encryption and masking
 - **4.3.1** <b>App</b>ly <b>mask</b>ing <b>a</b>nd <b>anonymi</b>zation <b>f</b>or <b>compl</b>iance/<b>pol</b>icy.
-- **4.3.2** <b>Encr</b>ypt/<b>decr</b>ypt <b>wi</b>th <b>ke</b>ys ([<b>K</b>ey <b>Manag</b>ement <b>Serv</b>ice [KMS]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>a</b>ws-<b>k</b>ms)).
+- **4.3.2** <b>Encr</b>ypt/<b>decr</b>ypt <b>wi</b>th <b>ke</b>ys ([Key Management Service [KMS]](00-data-basics-for-beginners.md#aws-kms)).
 - **4.3.3** <b>Confi</b>gure <b>encry</b>ption <b>acr</b>oss <b>acco</b>unt <b>bound</b>aries.
 - **4.3.4** <b>Encr</b>ypt <b>i</b>n <b>tran</b>sit <b>o</b>r **before** <b>tran</b>sit.
 
@@ -87,7 +87,7 @@
 
 | | <b>Secu</b>rity <b>gro</b>up | <b>Netw</b>ork <b>Acc</b>ess <b>Cont</b>rol <b>Li</b>st (ACL) |
 |---|---|---|
-| <b>Lev</b>el | <b>Elas</b>tic <b>Netw</b>ork <b>Inter</b>face (ENI)/<b>inst</b>ance ([<b>Gl</b>ue](00-data-basics-for-beginners.md#aws-glue) <b>conne</b>ction <b>Elas</b>tic <b>Netw</b>ork <b>Inter</b>faces [ENIs], <b>Reds</b>hift, [<b>Relat</b>ional <b>Data</b>base <b>Serv</b>ice [RDS]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-<b>r</b>ds), EMR, <b>Lam</b>bda <b>i</b>n VPC) | <b>Sub</b>net |
+| <b>Lev</b>el | <b>Elas</b>tic <b>Netw</b>ork <b>Inter</b>face (ENI)/<b>inst</b>ance ([<b>Gl</b>ue](00-data-basics-for-beginners.md#aws-glue) <b>conne</b>ction <b>Elas</b>tic <b>Netw</b>ork <b>Inter</b>faces [ENIs], <b>Reds</b>hift, [Relational Database Service [RDS]](00-data-basics-for-beginners.md#amazon-rds), EMR, <b>Lam</b>bda <b>i</b>n VPC) | <b>Sub</b>net |
 | <b>Sta</b>te | **Stateful** (<b>ret</b>urn <b>traf</b>fic <b>allo</b>wed <b>automat</b>ically) | **Stateless** (<b>all</b>ow <b>bo</b>th <b>direc</b>tions, <b>in</b>cl. <b>ephem</b>eral <b>por</b>ts) |
 | <b>Rul</b>es | **Allow only** | <b>All</b>ow <b>a</b>nd <b>de</b>ny, <b>numb</b>ered <b>ord</b>er |
 | <b>Sour</b>ces | <b>Class</b>less <b>Int</b>er-<b>Dom</b>ain <b>Rout</b>ing <b>ran</b>ges (CIDRs), <b>pre</b>fix <b>lis</b>ts, **other security groups** | CIDRs <b>on</b>ly |
@@ -143,7 +143,7 @@
 
 **S3 Access Points in plain English.** <b>A</b> <b>sha</b>red <b>da</b>ta-<b>la</b>ke <b>buc</b>ket <b>m</b>ay <b>ser</b>ve <b>doz</b>ens <b>o</b>f <b>tea</b>ms; <b>o</b>ne <b>hu</b>ge <b>buc</b>ket <b>pol</b>icy <b>beco</b>mes <b>unmana</b>geable. <b>A</b>n <b>acc</b>ess <b>poi</b>nt <b>i</b>s <b>a</b> <b>nam</b>ed <b>do</b>or <b>in</b>to <b>t</b>he <b>buc</b>ket <b>wi</b>th <b>i</b>ts <b>o</b>wn <b>sma</b>ll <b>pol</b>icy (<b>a</b>nd <b>optio</b>nally <b>restr</b>icted <b>t</b>o <b>a</b> VPC), <b>s</b>o <b>ea</b>ch <b>te</b>am <b>ge</b>ts <b>i</b>ts <b>o</b>wn <b>do</b>or <b>a</b>nd <b>rul</b>es.
 
-- **Identity-based policies** (<b>atta</b>ched <b>t</b>o <b>use</b>rs/<b>gro</b>ups/<b>rol</b>es) <b>v</b>s **resource-based policies** (<b>atta</b>ched <b>t</b>o <b>t</b>he <b>reso</b>urce: S3 <b>buc</b>ket <b>pol</b>icy, KMS <b>k</b>ey <b>pol</b>icy, [<b>Sim</b>ple <b>Que</b>ue <b>Serv</b>ice [SQS]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-<b>s</b>qs) <b>que</b>ue <b>pol</b>icy, <b>Secr</b>ets <b>Mana</b>ger <b>reso</b>urce <b>pol</b>icy, <b>Lam</b>bda <b>permis</b>sions).
+- **Identity-based policies** (<b>atta</b>ched <b>t</b>o <b>use</b>rs/<b>gro</b>ups/<b>rol</b>es) <b>v</b>s **resource-based policies** (<b>atta</b>ched <b>t</b>o <b>t</b>he <b>reso</b>urce: S3 <b>buc</b>ket <b>pol</b>icy, KMS <b>k</b>ey <b>pol</b>icy, [Simple Queue Service [SQS]](00-data-basics-for-beginners.md#amazon-sqs) <b>que</b>ue <b>pol</b>icy, <b>Secr</b>ets <b>Mana</b>ger <b>reso</b>urce <b>pol</b>icy, <b>Lam</b>bda <b>permis</b>sions).
 - **S3 Access Points**: <b>nam</b>ed <b>netw</b>ork <b>endpo</b>ints <b>o</b>n <b>a</b> <b>buc</b>ket, <b>ea</b>ch <b>wi</b>th **its own access point policy**. <b>Th</b>ey <b>simp</b>lify <b>mana</b>ging <b>acc</b>ess <b>f</b>or <b>ma</b>ny <b>tea</b>ms/<b>ap</b>ps <b>o</b>n <b>a</b> <b>sha</b>red <b>buc</b>ket. <b>Th</b>ey <b>c</b>an <b>b</b>e **VPC-only** (<b>netw</b>ork <b>ori</b>gin = VPC). <b>T</b>he <b>buc</b>ket <b>pol</b>icy <b>c</b>an <b>dele</b>gate <b>cont</b>rol <b>t</b>o <b>acc</b>ess <b>poi</b>nts.
 - **VPC endpoint policies**: <b>rest</b>rict *<b>whi</b>ch* <b>resou</b>rces/<b>acti</b>ons <b>c</b>an <b>b</b>e <b>reac</b>hed <b>thro</b>ugh <b>t</b>he <b>endp</b>oint (<b>e</b>.<b>g</b>., <b>on</b>ly <b>t</b>he <b>comp</b>any's <b>buck</b>ets → <b>da</b>ta <b>exfilt</b>ration <b>prote</b>ction).
 - <b>Buc</b>ket <b>pol</b>icy <b>condi</b>tions: `aws:SourceVpce` (<b>on</b>ly <b>v</b>ia <b>a</b> <b>spec</b>ific <b>endp</b>oint), `aws:SourceVpc`, `aws:PrincipalOrgID` (<b>on</b>ly <b>princ</b>ipals <b>i</b>n <b>yo</b>ur <b>organi</b>zation), `aws:SecureTransport`.
@@ -155,7 +155,7 @@
 
 **What "managed" means.** <b>A</b> *<b>mana</b>ged* <b>serv</b>ice (<b>Gl</b>ue, <b>Ath</b>ena, DynamoDB) <b>i</b>s <b>r</b>un <b>b</b>y AWS: <b>i</b>t <b>patc</b>hes <b>t</b>he <b>serv</b>ers, <b>kee</b>ps <b>th</b>em <b>avail</b>able <b>a</b>nd <b>secu</b>res <b>t</b>he <b>under</b>lying <b>soft</b>ware. <b>Y</b>ou <b>on</b>ly <b>confi</b>gure <b>acc</b>ess, <b>encry</b>ption <b>a</b>nd <b>da</b>ta. <b>A</b>n *<b>unman</b>aged* <b>des</b>ign (<b>Kaf</b>ka <b>y</b>ou <b>inst</b>all <b>o</b>n EC2) <b>han</b>ds <b>y</b>ou <b>fu</b>ll <b>cont</b>rol <b>b</b>ut <b>al</b>so <b>a</b>ll <b>t</b>he <b>cho</b>res: OS <b>patc</b>hes, <b>soft</b>ware <b>upgr</b>ades, <b>back</b>ups, <b>hi</b>gh <b>availa</b>bility, <b>secu</b>rity <b>harde</b>ning. <b>T</b>he <b>ex</b>am <b>usua</b>lly <b>pref</b>ers <b>mana</b>ged <b>opti</b>ons <b>unl</b>ess <b>a</b> <b>requir</b>ement <b>dema</b>nds <b>cont</b>rol.
 
-| | <b>Mana</b>ged (<b>Gl</b>ue, <b>Ath</b>ena, <b>Reds</b>hift <b>Serve</b>rless, DynamoDB, [<b>Mana</b>ged <b>Strea</b>ming <b>f</b>or <b>Apa</b>che <b>Kaf</b>ka [MSK]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-<b>m</b>sk) <b>Serve</b>rless, [<b>Fire</b>hose](00-data-basics-for-beginners.md#amazon-data-firehose)) | <b>Unman</b>aged / <b>se</b>lf-<b>mana</b>ged ([<b>Kaf</b>ka](00-data-basics-for-beginners.md#apache-kafka) <b>o</b>r [<b>Had</b>oop](00-data-basics-for-beginners.md#apache-hadoop) <b>o</b>n <b>Elas</b>tic <b>Comp</b>ute <b>Clo</b>ud [EC2], DB <b>o</b>n EC2) |
+| | <b>Mana</b>ged (<b>Gl</b>ue, <b>Ath</b>ena, <b>Reds</b>hift <b>Serve</b>rless, DynamoDB, [Managed Streaming for Apache Kafka [MSK]](00-data-basics-for-beginners.md#amazon-msk) <b>Serve</b>rless, [<b>Fire</b>hose](00-data-basics-for-beginners.md#amazon-data-firehose)) | <b>Unman</b>aged / <b>se</b>lf-<b>mana</b>ged ([<b>Kaf</b>ka](00-data-basics-for-beginners.md#apache-kafka) <b>o</b>r [<b>Had</b>oop](00-data-basics-for-beginners.md#apache-hadoop) <b>o</b>n <b>Elas</b>tic <b>Comp</b>ute <b>Clo</b>ud [EC2], DB <b>o</b>n EC2) |
 |---|---|---|
 | <b>Patc</b>hing, <b>Opera</b>ting <b>Sys</b>tem (OS), <b>Hi</b>gh <b>Availa</b>bility (HA) | AWS | **You** |
 | <b>Secu</b>rity <b>respons</b>ibility | <b>Y</b>ou <b>confi</b>gure IAM, <b>encry</b>ption, <b>netw</b>ork; AWS <b>secu</b>res <b>t</b>he <b>infrast</b>ructure | <b>Y</b>ou <b>al</b>so <b>sec</b>ure <b>t</b>he OS, <b>soft</b>ware, <b>patc</b>hes, <b>back</b>ups |
@@ -217,7 +217,7 @@
 | <b>Co</b>st | <b>P</b>er <b>sec</b>ret <b>p</b>er <b>mon</b>th + API <b>cal</b>ls | **Standard tier free** |
 | <b>Ex</b>am <b>cho</b>ice | "**Rotate automatically**", DB <b>creden</b>tials <b>f</b>or RDS/<b>Reds</b>hift | <b>Che</b>ap <b>con</b>fig/<b>fla</b>gs, <b>n</b>o <b>rota</b>tion <b>nee</b>ded |
 
-<b>Gl</b>ue <b>connec</b>tions, <b>Lam</b>bda, EMR, [<b>Mana</b>ged <b>Workf</b>lows <b>f</b>or <b>Apa</b>che <b>Airf</b>low [MWAA]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>ama</b>zon-<b>mw</b>aa), <b>a</b>nd [QuickSight](00-data-basics-for-beginners.md#amazon-quicksight) <b>c</b>an <b>a</b>ll <b>re</b>ad <b>fr</b>om <b>Secr</b>ets <b>Mana</b>ger. **Never** <b>p</b>ut <b>creden</b>tials <b>i</b>n <b>co</b>de, <b>pla</b>in <b>enviro</b>nment <b>varia</b>bles, <b>o</b>r <b>j</b>ob <b>param</b>eters.
+<b>Gl</b>ue <b>connec</b>tions, <b>Lam</b>bda, EMR, [Managed Workflows for Apache Airflow [MWAA]](00-data-basics-for-beginners.md#amazon-mwaa), <b>a</b>nd [QuickSight](00-data-basics-for-beginners.md#amazon-quicksight) <b>c</b>an <b>a</b>ll <b>re</b>ad <b>fr</b>om <b>Secr</b>ets <b>Mana</b>ger. **Never** <b>p</b>ut <b>creden</b>tials <b>i</b>n <b>co</b>de, <b>pla</b>in <b>enviro</b>nment <b>varia</b>bles, <b>o</b>r <b>j</b>ob <b>param</b>eters.
 
 **Exam traps (credential storage).** "<b>Rot</b>ate DB <b>creden</b>tials <b>automat</b>ically" → <b>Secr</b>ets <b>Mana</b>ger. "<b>Che</b>ap, <b>n</b>o <b>rota</b>tion, <b>con</b>fig <b>fl</b>ag" → <b>Param</b>eter <b>Sto</b>re <b>stan</b>dard <b>ti</b>er.
 
@@ -357,7 +357,7 @@
 
 **In transit (TLS):**
 - AWS <b>serv</b>ice <b>endpo</b>ints <b>u</b>se <b>Hyper</b>text <b>Tran</b>sfer <b>Prot</b>ocol <b>Sec</b>ure (HTTPS)/TLS. **Enforce** <b>i</b>t <b>wi</b>th <b>buc</b>ket <b>poli</b>cies <b>deny</b>ing <b>requ</b>ests <b>whe</b>re **`aws:SecureTransport` = false**.
-- <b>Reds</b>hift: <b>param</b>eter **`require_ssl = true`**. RDS PostgreSQL: **`rds.force_ssl = 1`**. MySQL: `REQUIRE SSL` <b>p</b>er <b>us</b>er. <b>Ja</b>va <b>Data</b>base <b>Connec</b>tivity (JDBC)/[<b>Op</b>en <b>Data</b>base <b>Connec</b>tivity [ODBC]](00-<b>da</b>ta-<b>bas</b>ics-<b>f</b>or-<b>begin</b>ners.<b>m</b>d#<b>jd</b>bc-<b>a</b>nd-<b>od</b>bc): <b>Sec</b>ure <b>Sock</b>ets <b>Lay</b>er (SSL) <b>opti</b>ons.
+- <b>Reds</b>hift: <b>param</b>eter **`require_ssl = true`**. RDS PostgreSQL: **`rds.force_ssl = 1`**. MySQL: `REQUIRE SSL` <b>p</b>er <b>us</b>er. <b>Ja</b>va <b>Data</b>base <b>Connec</b>tivity (JDBC)/[Open Database Connectivity [ODBC]](00-data-basics-for-beginners.md#jdbc-and-odbc): <b>Sec</b>ure <b>Sock</b>ets <b>Lay</b>er (SSL) <b>opti</b>ons.
 - EMR <b>secu</b>rity <b>configu</b>ration: <b>i</b>n-<b>tran</b>sit TLS <b>betw</b>een <b>nod</b>es.
 - <b>Hyb</b>rid <b>netw</b>orks: <b>Si</b>te-<b>t</b>o-<b>Si</b>te <b>Virt</b>ual <b>Priv</b>ate <b>Netw</b>ork [VPN] (IPsec), <b>Dir</b>ect <b>Conn</b>ect (+ MACsec <b>o</b>r VPN <b>ov</b>er <b>Dir</b>ect <b>Conn</b>ect [DX]).
 
